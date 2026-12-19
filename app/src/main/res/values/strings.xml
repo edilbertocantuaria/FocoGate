@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">FocoGate</string>
+    <string name="service_desc">Detecta quando você abre uma rede social da sua lista e leva você ao QConcursos antes.</string>
+</resources>
